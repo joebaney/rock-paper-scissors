@@ -1,8 +1,3 @@
-// starting out, remove the logic to play rounds (I don't have that, mines based on score)
-// create three buttons, one for each selection (rock, paper, scissors)
-// make sure that playGame() is called when the player makes their selection
-// add a div to display the results of the game, change all the c.logs to DOM methods
-// display the active score, and announce the winner once a player has reached 5 points
 const body = document.querySelector("body");
 const container = document.createElement("div");
 const rock = document.createElement("button");
